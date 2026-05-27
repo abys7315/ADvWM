@@ -1,0 +1,6 @@
+com\worldmodel\Application.class
+com\worldmodel\controller\MLProxyController.class
+com\worldmodel\client\PythonMLClient.class
+com\worldmodel\config\WebSocketConfig.class
+com\worldmodel\config\CorsConfig$1.class
+com\worldmodel\config\CorsConfig.class

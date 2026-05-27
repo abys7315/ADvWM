@@ -1,0 +1,26 @@
+# Full experiment config — GLA attack on Cheetah-run, all defense combos
+experiment_name: gla_cheetah_ablation
+attack_type: gla
+environment: cheetah-run
+budget: 0.1
+n_episodes: 50
+imagination_horizon: 15
+pgd_steps: 20
+use_wandb: false
+seed: 42
+output_dir: experiments/results
+device: cpu
+
+# Defense ablation will loop over these combos automatically
+defense_ablation:
+  - []
+  - [awmt]
+  - [lad]
+  - [certified]
+  - [ensemble]
+  - [awmt, lad]
+  - [awmt, lad, ensemble]
+  - [awmt, lad, certified, ensemble]
+
+# Budget ablation
+budget_ablation: [0.01, 0.05, 0.1, 0.2, 0.5]

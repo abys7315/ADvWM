@@ -1,0 +1,28 @@
+# Full paper results experiment — all 4 attacks × 2 defense configs
+experiment_name: paper_main_results
+n_episodes: 50
+use_wandb: false
+seed: 42
+output_dir: experiments/results
+device: cpu
+
+attacks:
+  - type: gla
+    budget: 0.1
+  - type: gan
+    budget: 0.08
+  - type: replay
+    budget: 0.1
+  - type: temporal
+    budget: 0.04
+
+environments:
+  - cheetah-run
+  - walker-walk
+  - hopper-hop
+  - minigrid
+
+defense_configs:
+  no_defense: []
+  full_defense: [awmt, lad, certified, ensemble]
+  minimal_defense: [lad, ensemble]
