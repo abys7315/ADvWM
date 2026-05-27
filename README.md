@@ -1,6 +1,5 @@
 # ⚔️ Adversarial World Model Attacks on Autonomous Agents
 
-> **B.Tech 4th Year Capstone Project — 2025–26**
 > Pioneering the field of World Model Security in Model-Based Reinforcement Learning.
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)](https://python.org)
