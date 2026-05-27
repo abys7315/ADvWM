@@ -305,32 +305,4 @@ Interactive docs: `http://localhost:8000/docs`
 
 ---
 
-## 🗓️ 16-Week Roadmap
 
-| Weeks | Phase | Status |
-|-------|-------|--------|
-| 1–2 | Foundation + DreamerV3 setup | Ready |
-| 3–4 | GLA Attack implementation | ✅ Complete |
-| 5–6 | GAN Poisoner | ✅ Complete |
-| 7 | Replay + Temporal attacks | ✅ Complete |
-| 8 | Mid-semester review | Dashboard demo ready |
-| 9–10 | AWMT + LAD defenses | ✅ Complete |
-| 11 | Certified + Ensemble defenses | ✅ Complete |
-| 12 | Backend API | ✅ Complete |
-| 13 | React Dashboard | ✅ Complete |
-| 14–16 | Integration, paper, presentation | In progress |
-
----
-
-## 🏆 Why This Wins
-
-- **🔬 Novel Research**: Zero published papers on latent world model adversarial attacks
-- **🎬 Live Demo**: Watch latent space being poisoned in real time
-- **⚔️ + 🛡️**: Complete attack + defense research story
-- **📐 Full Stack**: PyTorch + FastAPI + React + D3.js
-- **📄 Publishable**: NeurIPS / ICML quality research gap
-- **🔒 Safety Net**: Each component is independently valuable
-
----
-
-*Prepared for B.Tech 4th Year Capstone · Adversarial World Model Security · 2025–26*
